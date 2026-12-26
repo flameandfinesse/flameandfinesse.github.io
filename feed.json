@@ -1,0 +1,14 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "flame &amp; finesse",
+    "description": "",
+    "home_page_url": "https://flameandfinesse.de",
+    "feed_url": "https://flameandfinesse.de/feed.json",
+    "user_comment": "",
+    "icon": "https://flameandfinesse.de/media/website/logo.png",
+    "author": {
+        "name": "Ute Kaden"
+    },
+    "items": [
+    ]
+}
